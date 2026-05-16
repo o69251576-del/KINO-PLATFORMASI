@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: black;
+}
+
+.logo {
+  color: red;
+}
+
+.links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: red;
+}
+
+.search {
+  background: #222;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.search input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+/* HERO */
+.hero {
+  height: 400px;
+  background: url("https://wallpaperaccess.com/full/329583.jpg") center/cover;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+}
+
+.hero-content {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hero button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* MOVIES */
+.movies {
+  padding: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(to top, black, transparent);
+  padding: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+.watch-btn {
+  margin-top: 5px;
+  padding: 5px 10px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.overlay {
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.video-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.video-wrapper {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.video-wrapper iframe {
+  width: 80%;
+  height: 450px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}

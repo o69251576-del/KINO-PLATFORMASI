@@ -1,0 +1,39 @@
+h1{
+    color:black;
+    background-color: chartreuse;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    cursor:Text Select;
+    width:300px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+
+}
+button{
+    width:100px;
+    height:35px;
+    border: none;
+    background-color:chocolate;
+    font-size: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    gap:20px;
+    border-radius: 20px;
+
+
+}
+p{
+width:500px;
+height:30px;
+font-size:20px;
+background-color:khaki;
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border-radius: 20px;
+}

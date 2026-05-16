@@ -1,0 +1,10 @@
+.tados{
+    width:100%;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.todoskey{
+    border:2px solid #222;
+    padding:1rem;
+}
